@@ -2,3 +2,5 @@ github.com/matteo-cristino/private-go v0.0.0-20260113092041-e721e1e40210 h1:RRmE
 github.com/matteo-cristino/private-go v0.0.0-20260113092041-e721e1e40210/go.mod h1:VTLPpFo0Kx0qq8qO4+LvwaPzQl8nf61sgHv+k+4WLm8=
 github.com/matteo-cristino/private-go v0.0.0-20260113093538-e59489f033bb h1:s1lxbf389FFMo+tWKrqDjvFFo67LZ3op+ZbcNx8OJGU=
 github.com/matteo-cristino/private-go v0.0.0-20260113093538-e59489f033bb/go.mod h1:VTLPpFo0Kx0qq8qO4+LvwaPzQl8nf61sgHv+k+4WLm8=
+github.com/matteo-cristino/private-go v0.0.0-20260113103612-d8b7d985fad6 h1:FwcMmjA00bUKEpPhcUo3UywZf1jzxVnUFkiwulBreoE=
+github.com/matteo-cristino/private-go v0.0.0-20260113103612-d8b7d985fad6/go.mod h1:VTLPpFo0Kx0qq8qO4+LvwaPzQl8nf61sgHv+k+4WLm8=
